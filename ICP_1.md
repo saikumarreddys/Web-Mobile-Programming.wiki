@@ -4,6 +4,23 @@
 
 **In Class Programming:**
 
+
+**Purpose**:
+
+Develop an html page that displays documentation for the git repository creation for Web/Mobile Programming Course.
+Create a git repository.
+Installing webStrom IDE.
+Languages Used:
+HTML, CSS
+
+**Tool Used:**
+WebStorm, GitHub
+
+
+
+
+
+
 **1.Show that you have WebStorm installed on your machine**
 
 ![](https://github.com/saikumarreddys/Web-Mobile-Programming/blob/master/ICP1/Documentation/WebStorm%20installed.png)
